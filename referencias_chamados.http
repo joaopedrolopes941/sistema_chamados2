@@ -1,0 +1,39 @@
+###
+GET http://localhost:3000/chamados
+
+
+###
+GET http://localhost:3000/chamados/1
+
+
+###
+POST http://localhost:3000/chamados
+Content-Type: application/json
+{
+ "titulo": "Defeito de tela",
+ "descricao": "O computador está com riscos na tela",
+ "responsavel_id": 1
+}
+
+
+###
+POST http://localhost:3000/procurar/chamados
+Content-Type: application/json
+{
+ "responsavel_id": 1
+}
+
+
+###
+PUT http://localhost:3000/chamados/1
+Content-Type: application/json
+{
+ "titulo": "Defeito de tela",
+ "descricao": "O monitor está funcionando normalmente",
+ "status_chamado": "Em andamento",
+ "responsavel_id": 1
+}
+
+
+###
+DELETE http://localhost:3000/chamados/1
